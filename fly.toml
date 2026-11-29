@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for panel-aq-mlw on 2026-11-29T12:49:22Z
+# fly.toml app configuration file generated for panel-pasargad on 2026-11-29T13:16:12Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'panel-aq-mlw'
-primary_region = 'iad'
+app = 'panel-pasargad'
+primary_region = 'fra'
 
 [build]
 [http_service]
@@ -16,6 +16,6 @@ primary_region = 'iad'
   processes = ['app']
 
 [[vm]]
-  memory = '256mb'
+  memory = '512mb'
   cpu_kind = 'shared'
   cpus = 1
